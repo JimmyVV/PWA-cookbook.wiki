@@ -1,6 +1,7 @@
 # PWA 背景
 
 
+
 首先，PWA 是啥？ PWA 全称是: `Progressive Web Apps`。这是 2016 年，[Google I/O][1] 大会上提出一个 `Next Web Generation` 的概念。这并不是描述一个技术，而是一些技术的合集。PWA 是专门应对手机 Web 开发而提出的，通过新技术的成熟，实现最好的 Web + 手机 APP。也就是说，能让你在使用 Web 的时候感觉像是在使用 APP。
 
 如果是初创公司想推出一款新的产品，首选型是 Native APP，那么，可以预计该公司在吸引流量的时候，一定会感觉到 `这真 TM 难`。不过，我这也并不是说，你选型使用 Web 就一定容易。本质上还是需要该产品打磨的足够好才行。不过，我们话说回来，在初期，Native APP 和 Web APP，在传播上的难度还真不是一回事。
@@ -31,9 +32,28 @@
 
 ![PWA (1).png-5.7kB][3]
 
-接下来，我们将按照上面的技术图谱一个一个的来讲解。
+## 入门指南
+
+相关学习，可以参考 [JimmyVV/PWA-cookbook][4]。或者可以直接参阅我的 blog：
+
+ - [PWA guider][5]
+ - [响应式开发][6]
+ - [Service Worker][7]
+ - [Web 推送技术][8]
+ - [PWA 实践指导][9]
+
+看完不赞的，我们来过两招：
+
+![image_1bapi0e52h64lrl18jn1fag1alo9.png-253.2kB][10]
 
 
   [1]: https://www.youtube.com/watch?v=oujlrIZkyYY
   [2]: http://static.zybuluo.com/jimmythr/rf2bxrnma3b6utkcteqei6me/add-to-home-screen.gif
   [3]: http://static.zybuluo.com/jimmythr/n8goz81w0qlox2qod6g21tcb/PWA%20%281%29.png
+  [4]: https://github.com/JimmyVV/PWA-cookbook/wiki/PWA-guider
+  [5]: https://www.villainhr.com/page/2017/03/09/PWA%20%E8%83%8C%E6%99%AF
+  [6]: https://www.villainhr.com/page/2017/03/09/%E5%93%8D%E5%BA%94%E5%BC%8F%E5%BC%80%E5%8F%91
+  [7]: https://www.villainhr.com/page/2017/01/08/Service%20Worker%20%E5%85%A8%E9%9D%A2%E8%BF%9B%E9%98%B6
+  [8]: https://www.villainhr.com/page/2017/01/08/Web%20%E6%8E%A8%E9%80%81%E6%8A%80%E6%9C%AF
+  [9]: https://www.villainhr.com/page/2017/03/09/PWA%20%E5%85%B7%E4%BD%93%E5%AE%9E%E8%B7%B5
+  [10]: http://static.zybuluo.com/jimmythr/14om1qvdr13dboy7vfmh6okx/image_1bapi0e52h64lrl18jn1fag1alo9.png
